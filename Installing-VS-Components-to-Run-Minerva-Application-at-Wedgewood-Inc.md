@@ -12,14 +12,14 @@ TypeScript 2.3 SDK
 ### Debugging and Testing
 Coded UI Test
 
-### Copy these folders into SPA project
-e2e
-node_modules
-Scripts
+## Copy these folders into SPA project
+### e2e
+### node_modules
+### Scripts
 
-### Set the solution to open multiple projects
-SPA
-API - do not open a webpage
+## Set the solution to open multiple projects
+### SPA
+### API - do not open a webpage
 
 
 
