@@ -12,7 +12,7 @@ TypeScript 2.3 SDK
 ### Debugging and Testing
 Coded UI Test
 
-## Copy these folders into SPA project
+## Restore Package.json for these Errors
 ### e2e
 ### node_modules
 ### Scripts
